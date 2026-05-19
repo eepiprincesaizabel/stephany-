@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>stephany</title>
+</head>
+<body>
+    <h1 style="color:#eb3489">voleibol</h1>
+<h6>rosamaria
+    
+    <hr>
+</h6>
+<p>rosa maria é &it; a <em>melhor</em> de todas</p>
+<img src = " https://static.gazetaesportiva.com/uploads/imagem/2021/08/06/WhatsApp-Image-2021-08-06-at-10.36.01-3.jpeg " alt= "rosa maria a melhor" width = "300" heigth = "200">
+<a href="https://women.volleybox.net/pt/rosamaria-montibeller-p1341">clique aqui para ver a mais mais</a>
+<ol>
+<li>rosa maria joga muito</li>
+<li>rosa maria a melhor 7 de todas</li>
+<li>rosa maria a melhor 7 qur a seleçao ja teve</li>
+</ol>
+<form id="meuFormulario">
+<label>nome</label>
+<input type="text" name="stephany" placeholder="digite se nome aqui">
+<imput type ="text" id="nome"
+<button type="submit">enviar</button>
+</form>
+<img id="minhaLampada" src="https://www.w3schools.com/js/pic_bulboff.gif" width="100">
+<br><br>
+<button onclick="ligar()">Ligar</button>
+<button onclick="desligar()">Desligar</button>
+</body>
+<script>
+  var form = document.getElementById('meuFormulario');
+  
+  form.addEventListener("submit", e => {
+    e.preventDefault(); // Impede a página de recarregar
+    
+    // Fazendo o POST (Enviando o pedido para o garçom)
+    fetch('https://sheetdb.io/api/v1/fqgoikvtp50ey', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        "nome": document.getElementById("nomeAluno").value,
+        "comida": document.getElementById("comidaAlvo").value
+      })
+    })
+    .then(response => response.json())
+    .then(dados => {
+        alert("Sucesso! Olhe a sua planilha agora!");
+    });
+  });
+ function ligar() {
+ document.getElementById("minhaLampada").src = "https://www.w3schools.com/js/pic_bulbon.gif";
+ }
+function desligar(){
+document.getElementById("minhaLampada").src = "https://www.w3schools.com/js/pic_bulboff.gif";
+}
+</script>
+</html>
